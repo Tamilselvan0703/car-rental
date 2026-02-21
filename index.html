@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <!-- nav -->
+        <div class="nav container">
+            <!-- logo -->
+            <a href="#" class="logo">Santa <span>Rents</span></a>
+            <!-- navbar -->
+            <div class="navbar">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#trending" class="nav-link">Collection</a>
+                <a href="#rentals" class="nav-link">Cars</a>
+                <!-- <a href="#team" class="nav-link">Team</a> -->
+                <a href="#reviews" class="nav-link">Reviews</a>
+            </div>
+            <!-- nav icons -->
+            <div class="nav-icons">
+                <a href="#"><i class='bx bx-search-alt'></i></a>
+                <a href="#"><i class='bx bx-user user-icon'></i></a>
+                <!-- menu icon -->
+                <div class="menu-icon">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- home -->
+    <section class="home" id="home">
+        <div class="home-content container">
+            <div class="home-image">
+                <img src="./image/home.png" alt="" width="1000px">
+            </div>
+            <!-- <form action="" class="input-form">
+                <div class="input-box input-border">
+                    <span>Location</span>
+                    <input type="search" placeholder="Search places">
+                </div>
+                <div class="input-box input-border">
+                    <span>Start</span>
+                    <input type="date" name="start-date" id="start-date">
+                </div>
+                <div class="input-box">
+                    <span>Return</span>
+                    <input type="date" name="return-date" id="return-date">
+                </div>
+                <i class='bx bx-search-alt-2 search-btn'></i>
+            </form> -->
+        </div>
+    </section>
+    <!-- trending -->
+    <section class="trending container" id="trending">
+        <!-- heading -->
+        <div class="heading">
+            <h2>Our Collection</h2>
+        </div>
+        <!-- trending content -->
+        <div class="trending-content">
+            <div class="trend-box">
+                <!-- <h4>Porsche</h4> -->
+                <a href="./porsche.html">
+                    <img src="./image/trend-1.png" style="width: 100%;">
+                    <h3 style="color: black;">Porsche</h3>
+                    <p>From<i class='bx bx-rupee rupee'></i>20,000/day</p>
+                </a>
+            </div>
+            <div class="trend-box">
+                <a href="./Mercedes.html">
+                    <!-- <h4>Mercesedes</h4> -->
+                    <img src="./image/trend-2.png" style="width: 100%;">
+                    <h3 style="color: black;">Mercedes-Benz</h3>
+                    <p>From<i class='bx bx-rupee rupee'></i>20,000/day</p>
+                </a>
+            </div>
+            <div class="trend-box">
+                <a href="./audi.html">
+                    <!-- <h4>Electric</h4> -->
+                    <img src="./image/trend-3.png" style="width: 100%;">
+                    <h3 style="color: black;">Audi</h3>
+                    <p>From<i class='bx bx-rupee rupee'></i>20,000/day</p>
+                </a>
+            </div>
+            <div class="trend-box">
+                <a href="./BMW.html">
+                    <!-- <h4>Electric</h4> -->
+                    <img src="./image/trend-4.png" style="width: 100%;">
+                    <h3 style="color: black;">BMW</h3>
+                    <p>From<i class='bx bx-rupee rupee'></i>20,000/day</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Rentala -->
+    <section class="rentals container" id="rentals">
+        <!-- heading -->
+        <div class="heading">
+            <h2>Our top rentals</h2>
+            <p>Discover our top car rentals,providing comfort,affordablity,and convenience to make your next journey
+                smooth and enjoyable!</p>
+        </div>
+        <!-- rental contents -->
+        <div class="rentals-content">
+            <!-- box-1 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-1.png" alt="" style="width: 100%;">
+                <h2>Rolls Royce</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-2 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-2.png" alt="" style="width: 100%;">
+                <h2>Macan 4</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-3 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-3.png" alt="" style="width: 100%;">
+                <h2>Cayanne S E-hybrid</h2>
+                <h4>Automatic/Manual</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-4 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-4.png" alt="" style="width: 100%;">
+                <h2>Nissan GT-R</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-5 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-5.png" alt="" style="width: 100%;">
+                <h2>Panemera Turbo</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-6 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-6.png" alt="" style="width: 100%;">
+                <h2>Nissan Ariya</h2>
+                <h4>Automatic/Manual</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-7 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-7.png" alt="" style="width: 100%;">
+                <h2>Cayanne Turbo</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+            <!-- box-8 -->
+            <div class="rental-box">
+                <div class="rental-top">
+                    <h3>Sedan</h3>
+                    <i class='bx bxs-heart'></i>
+                </div>
+                <img src="./image/rental-8.png" alt="" style="width: 100%;">
+                <h2>718 Boxster</h2>
+                <h4>Automatic</h4>
+                <div class="price-btn">
+                    <p><i class='bx bx-rupee rupee'></i>20,000 <span>/day</span></p>
+                    <a href="#" class="rental-btn">Rent</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- teams -->
+
+    <section class="team container" id="team">
+        <!-- heading -->
+        <div class="heading">
+            <h2>Rent a Car Just With 3 Steps</h2>
+        </div>
+        <div class="team-content">
+            <div class="team-box">
+                <img src="./image/3-steps-img-1.png" alt="" style="width: 100%;">
+                <h2>Choose a car</h2>
+                <p>You need to choose a car and decide on the date on which you want to rent it in Dubai.</p>
+            </div>
+            <div class="team-box">
+                <img src="./image/3-steps-img-2-1.png" alt="" style="width: 100%;">
+                <h2>Booking and Documents</h2>
+                <p>To reserve the choosen car for rental in Dubai, we need your driver's license details.</p>
+            </div>
+            <div class="team-box">
+                <img src="./image/3-steps-img-3-1.png" alt="" style="width: 100%;">
+                <h2>Signing the Contract</h2>
+                <p>On the rental day,quickly sign the contract and grab your supercar keys in Dubai,usually taking just
+                    10-20 minutes.</p>
+            </div>
+        </div>
+    </section>
+    <!-- reviews -->
+    <section class="reviews" id="reviews">
+        <div class="heading">
+            <h2>Our customer's</h2>
+        </div>
+        <div class="reviews-content container">
+            <div class="t-box">
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+                <p>"Fantastic service from start to finish! The car was cleanm, comfortable, ready on time.The staff was
+                    friendly and helpful, and the prices were very reasonable. Highly recommend this company"</p>
+                <div class="profile">
+                    <img src="./image/sanjay.jpeg" alt="">
+                    <div class="profile-data">
+                        <h3>Sanjay Kapoor</h3>
+                        <span>New Delhi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="t-box">
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+                <p>"Fantastic service from start to finish! The car was cleanm, comfortable, ready on time.The staff was
+                    friendly and helpful, and the prices were very reasonable. Highly recommend this company"</p>
+                <div class="profile">
+                    <img src="./image/mohammad-azharuddin-031747314-3x4.webp" alt="">
+                    <div class="profile-data">
+                        <h3>Mohammad Ibrahim</h3>
+                        <span>Uttar Pradesh</span>
+                    </div>
+                </div>
+            </div>
+            <div class="t-box">
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+                <p>"Fantastic service from start to finish! The car was cleanm, comfortable, ready on time.The staff was
+                    friendly and helpful, and the prices were very reasonable. Highly recommend this company"</p>
+                <div class="profile">
+                    <img src="./image/xavier.webp" alt="">
+                    <div class="profile-data">
+                        <h3>Xavier Britto</h3>
+                        <span>Hyderabad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="t-box">
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+                <p>"Fantastic service from start to finish! The car was cleanm, comfortable, ready on time.The staff was
+                    friendly and helpful, and the prices were very reasonable. Highly recommend this company"</p>
+                <div class="profile">
+                    <img src="./image/gowtham.jpeg" alt="">
+                    <div class="profile-data">
+                        <h3>Gowtham kumar</h3>
+                        <span>Bangalore</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+   
+    <section class="advantages">
+        <div class="container advantages__container">
+            <h2 class="nothing">Best Service and Prices at Santa Rents</h2>
+            <ul class="advantages__list">
+                <li class="advantages__item">
+                    <img width="60" height="60"
+                        src="https://brookcarrent.ae/wp-content/uploads/2023/12/car-delivery-1.png" alt="">
+                    <div class="advantages__right">
+                        <span>Luxury car delivery in All over India</span>
+                        <p>Flexible luxury car rental terms, you can pick up and complete the rental period both at the
+                            airport and other locations.</p>
+                    </div>
+                </li>
+                <li class="advantages__item">
+                    <img width="60" height="60" src="https://brookcarrent.ae/wp-content/uploads/2023/12/clean-car.png"
+                        alt="">
+                    <div class="advantages__right">
+                        <span>Tidiness</span>
+                        <p>We have our own detailing center,
+                            each car after renting undergoes a comprehensive cleaning of the interior and exterior.</p>
+                    </div>
+                </li>
+                <li class="advantages__item">
+                    <img width="60" height="60"
+                        src="https://brookcarrent.ae/wp-content/uploads/2023/12/no-deposit-1.png" alt="">
+                    <div class="advantages__right">
+                        <span>No deposit</span>
+                        <p>We trust our customers, therefore a deposit for renting a luxury car is not required!</p>
+                    </div>
+                </li>
+                <li class="advantages__item">
+                    <img width="61" height="60"
+                        src="https://brookcarrent.ae/wp-content/uploads/2023/12/extensive-car-selection.png" alt="">
+                    <div class="advantages__right">
+                        <span>Wide options</span>
+                        <p>We have more than 100 sports, exotic, luxury and premium cars for rent such as Lamborghini,
+                            Ferrari, Porsche, Bentley, BMW, Mercedes and others.</p>
+                    </div>
+                </li>
+                <li class="advantages__item">
+                    <img width="60" height="60"
+                        src="https://brookcarrent.ae/wp-content/uploads/2023/12/car-insurance.png" alt="">
+                    <div class="advantages__right">
+                        <span>Car insurance</span>
+                        <p>All of our vehicles are insured, providing our customers with added peace of mind when
+                            renting luxury car.</p>
+                    </div>
+                </li>
+                <li class="advantages__item">
+                    <img width="60" height="60"
+                        src="https://brookcarrent.ae/wp-content/uploads/2023/12/car-support-24-7.png" alt="">
+                    <div class="advantages__right">
+                        <span>24/7 support</span>
+                        <p>Our managers will assist you with any issues regarding exploitation of the car.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- footer -->
+
+    <div class="footer" id="footer">
+        <div class="footer-content container">
+            <div class="footer-box">
+                <a href="#" class="logo">Santa <span>Rents</span></a>
+                <div class="social">
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-whatsapp'></i></a>
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Opening Hours</h3>
+                <p><span>Mon</span>: 9:00 - 20:00</p>
+                <p><span>Tue</span>: 9:00 - 20:00</p>
+                <p><span>Wed</span>: 9:00 - 20:00</p>
+                <p><span>Thu</span>: 9:00 - 20:00</p>
+                <p><span>Fri</span>: 9:00 - 20:00</p>
+                <p><span>Sat</span>: 9:00 - 20:00</p>
+                <p><span>Sun</span>: Closed</p>
+            </div>
+            <div class="footer-box">
+                <h3>Information</h3>
+                <a href="#">About Us</a>
+                <a href="#">Blog</a>
+                <a href="#">Cars</a>
+                <a href="#">Trending</a>
+                <a href="#">Reviews</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact us</h3>
+                <p>+91-7010957119</p>
+                <p>santorents2024@gmail.com <br>santorents@gmail.com</p>
+                <p>Address:11,Opp to IDM Techpark,Santo street,Electronic city,Bangalore.</p>
+            </div>
+        </div>
+        <p class="copyright">&#169; 2024 Santo Rents All Copyrights Reserved</p>
+    </div>
+
+
+    <!-- link js -->
+    <script src="./main.js"></script>
+</body>
+
+</html>
